@@ -4,7 +4,7 @@ Test automation engineer, and the person who can't leave his gaming PCs alone �
 
 ```
 ⚙️ Daily drivers: Swift, XCTest, Python, PowerShell, bash, YAML
-🧪 Work: UI test automation, CI pipelines, test-reporting tools, AI-assisted dev workflows
+🧪 Work: UI test automation, CI pipelines, test-reporting tools
 🕹️ Home lab: Sunshine → Moonlight streaming to a handheld, a Steam box and TVs
 🐧 Bazzite / SteamOS, Proton, Decky plugins, MangoHud
 🔧 Upscaler & HDR modding: OptiScaler, RenoDX, Luma
